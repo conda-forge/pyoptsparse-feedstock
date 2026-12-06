@@ -45,7 +45,6 @@ requirements:
 
   host:
     - python
-    - python-build
     - pip
     - meson-python
     - ninja
