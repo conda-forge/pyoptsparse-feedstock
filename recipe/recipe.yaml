@@ -79,7 +79,6 @@ tests:
         - pip
         - testflo
         - parameterized
-        - setuptools
         - cyipopt
     script:
       - testflo -n 1 --pre_announce --verbose .
