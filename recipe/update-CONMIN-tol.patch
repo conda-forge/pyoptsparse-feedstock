@@ -2,7 +2,7 @@ diff --git a/tests/test_sphere.py b/tests/test_sphere.py
 index b1b5e29..ab41710 100644
 --- a/tests/test_sphere.py
 +++ b/tests/test_sphere.py
-@@ -41,7 +41,12 @@ class TestSphere(OptTest):
+@@ -41,7 +41,13 @@ class TestSphere(OptTest):
      xStar = {"xvars": np.zeros(N)}
  
      # Tolerances
