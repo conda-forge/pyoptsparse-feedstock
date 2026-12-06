@@ -79,6 +79,10 @@ tests:
         - testflo
         - parameterized
         - cyipopt
+        # egobox is not built for linux-aarch64 on conda-forge
+        - if: not (linux and aarch64)
+          then:
+            - egobox >=1.1.0
     script:
       - testflo -n 1 --pre_announce --verbose .
 
