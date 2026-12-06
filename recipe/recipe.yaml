@@ -17,7 +17,7 @@ source:
     - update-CONMIN-tol.patch
 
 build:
-  number: 0
+  number: 1
   skip:
     - match(python, "<3.11")
   python:
@@ -45,7 +45,6 @@ requirements:
 
   host:
     - python
-    - python-build
     - pip
     - meson-python
     - ninja
@@ -79,7 +78,6 @@ tests:
         - pip
         - testflo
         - parameterized
-        - setuptools
         - cyipopt
     script:
       - testflo -n 1 --pre_announce --verbose .
