@@ -13,6 +13,8 @@ source:
   sha256: ad7f3435ff8c4ea3a0e53f5536e795a35bc40645bb252c3c25c64a862baa7c3f
   patches:
     - skip-second-NSGA2-test.patch
+    # avoid a Windows lock on SLSQP.out leaked by test_lincon_error; remove once fixed upstream
+    - unique-slsqp-output-file-in-test.patch
 
 build:
   number: 0
