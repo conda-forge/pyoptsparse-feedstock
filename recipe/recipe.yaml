@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyoptsparse
-  version: "2.17.3"
+  version: "2.17.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/mdolab/pyoptsparse/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: ad7f3435ff8c4ea3a0e53f5536e795a35bc40645bb252c3c25c64a862baa7c3f
+  sha256: 4d19a8dcfaf62bf2de79ba6fbdcbcdcf51f46fe1219ac2f12cfa28e74221ab27
   patches:
     # avoid a Windows lock on SLSQP.out leaked by test_lincon_error; remove once fixed upstream
     - unique-slsqp-output-file-in-test.patch
